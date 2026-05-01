@@ -1,4 +1,5 @@
 # local-ai-agent-system
+This project demonstrates a production-like local AI agent with tool-calling and RAG capabilities.
 A local AI agent system based on Ollama + LangChain, featuring RAG, code execution, and multi-tool reasoning. Supports CLI, API, and Web UI for intelligent task automation.
 # Local AI Agent System
 
